@@ -1,6 +1,6 @@
 [build]
   publish = "dist"
-  command = "echo 'No build needed - using pre-built dist'"
+  command = "echo 'Using pre-built dist'"
 
 [[redirects]]
   from = "/*"
